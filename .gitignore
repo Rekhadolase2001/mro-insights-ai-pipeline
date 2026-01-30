@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Data (optional – remove if you want CSV in GitHub)
+data/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
